@@ -330,3 +330,6 @@ V1.34 (19 Nov 2025)
  - Added clock_gettime Declare 
  - Added TimeVal structure 
  - Added CLOCK_REALTIME constant
+
+V1.35 (23 Dec 2026)
+ - Changed lgI2cReadByteData to return integer to show errors
