@@ -22,10 +22,11 @@ Install instructions are:
 8) cd lg-master
 9) make
 10) sudo make install
-11) Place a small resistor and LED on GPIO pin #26
-12) create a Blink example program and copy the program and libraries to the RaspberryPi Desktop (make a 64-bit version)
-13) give the executable permission to run with something like: 'sudo chmod +x Blink'
-14) run the program with something like: 'sudo ./Blink'
+11) sudo ldconfig
+12) Place a small resistor and LED on GPIO pin #26
+13) create a Blink example program and copy the program and libraries to the RaspberryPi Desktop (make a 64-bit version)
+14) give the executable permission to run with something like: 'sudo chmod +x Blink'
+15) run the program with something like: 'sudo ./Blink'
 
 As of Aug 2024, the latest Operating System is Raspberry Pi OS with desktop, Kernel version 6.6, Debian version:12 (bookworm), with Raspberry Pi 4B, using Xojo's 2023 R4 (Xojo API2) code. 
 
